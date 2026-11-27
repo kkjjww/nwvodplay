@@ -60,6 +60,6 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 ## 开发备忘
 
-- 远端：`git@github.com:kkjjww/test1.git`，git 全局配了 `insteadOf`，`https://github.com/` 地址会自动改走 SSH（443 端口）；国内直连 HTTPS 会被重置
+- 远端：`git@github.com:kkjjww/nwvodplay.git`，git 全局配了 `insteadOf`，`https://github.com/` 地址会自动改走 SSH（443 端口）；国内直连 HTTPS 会被重置
 - 升级 NW.js 版本后，新解压出来的 dll/pak 会自动被 `.gitignore` 忽略，不会把仓库撑大
 - 提交前确认 `git status` 里没有意外加入的二进制文件
