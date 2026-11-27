@@ -1,0 +1,18 @@
+# NW.js 运行时二进制（体积过大，不入库；请从 NW.js 官方发行包获取）
+*.dll
+*.dll.bak
+*.exe
+*.pak
+*.dat
+*.bin
+vk_swiftshader_icd.json
+locales/
+swiftshader/
+Dictionaries/
+nw_elf.dll
+
+# 备份与打包产物
+bak/
+dist/
+*.zip
+*.7z

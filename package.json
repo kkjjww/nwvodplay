@@ -1,0 +1,18 @@
+{
+  "name": "nwvideo",
+  "version": "1.0.0",
+  "description": "影视播放器",
+  "main": "html/index.html",
+  "window": {
+    "title": "影视播放器",
+    "width": 1366,
+    "height": 820,
+    "min_width": 960,
+    "min_height": 600,
+    "icon": "",
+    "position": "center",
+    "frame": true
+  },
+  "nodejs": true,
+  "chromium-args": "--disable-web-security --allow-file-access-from-files"
+}

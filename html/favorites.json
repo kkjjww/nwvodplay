@@ -1,0 +1,38 @@
+[
+  {
+    "vodId": 98850,
+    "name": "蜘蛛侠：崭新之日",
+    "apiSource": "https://api.ffzyapi.com/api.php/provide/vod",
+    "poster": "https://fffgood.com/upload/vod/20260730-1/c529b0246d7cfe9177e54ac060d222a8.jpg",
+    "typeName": "动作片",
+    "year": "2026",
+    "remarks": "HD中字|国语",
+    "addedAt": 1794883595444,
+    "shareUrl": "https://vip.ffzy-plays.com/share/084a98ad13afbf5a1067b67132905483",
+    "download": {
+      "status": "done",
+      "path": "D:\\web2025\\nwvideo\\html\\downloads\\98850\\local.m3u8",
+      "dir": "D:\\web2025\\nwvideo\\html\\downloads\\98850",
+      "progress": "已完成",
+      "size": 2177463940
+    }
+  },
+  {
+    "vodId": 84666,
+    "name": "魔法少女育成计划restart",
+    "apiSource": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+    "poster": "https://img.dytt-tupian.com/upload/vod/20261006-1/a5185869067df568c11de77896cb3903.webp",
+    "typeName": "日韩动漫",
+    "year": "2026",
+    "remarks": "更新至第07集",
+    "addedAt": 1794883601523,
+    "shareUrl": "https://vip.dytt-tvs.com/share/b0c2187f8453302e766a91b72f65a6cf",
+    "download": {
+      "status": "done",
+      "path": "D:\\web2025\\nwvideo\\html\\downloads\\84666\\local.m3u8",
+      "dir": "D:\\web2025\\nwvideo\\html\\downloads\\84666",
+      "progress": "已完成",
+      "size": 304751948
+    }
+  }
+]
