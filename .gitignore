@@ -16,3 +16,6 @@ bak/
 dist/
 *.zip
 *.7z
+
+# 用户数据（离线影片下载）
+html/downloads/
