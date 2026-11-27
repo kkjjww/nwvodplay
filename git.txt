@@ -3,7 +3,7 @@ git init
 
 # 添加远程仓库
 
-git remote add origin https://github.com/kkjjww/test1.git
+git remote add origin https://github.com/kkjjww/nwvodplay.git
 
 
 # 查看远程仓库信息
@@ -58,17 +58,10 @@ rm -rf .git
 git init
 git add .
 git commit -m "重新初始化：清理历史后首次提交"
-git remote add origin https://github.com/kkjjww/test1.git
+git remote add origin https://github.com/kkjjww/nwvodplay.git
 git push -f origin main 
 # git push -f 会永久覆盖远程仓库现有的所有历史和文件
 
 https://blog.csdn.net/qq_43977440/article/details/149946715
 
 
-
-报问题、写教程有两个自带神器。psr.exe 叫步骤记录器，点了之后你每一步操作它都自动截图并生成一份带文字说明的文档，交给别人复现问题特别省事；resmon 是资源监视器，能看清楚到底是哪个进程占着磁盘、哪个程序锁住了文件，比任务管理器细得多。任务管理器里还有个「分析等待链」，某个程序卡死时右键看它，经常直接指出是谁在拖着它。文件操作里，robocopy 是被严重低估的一个。它支持多线程、断点续传、按属性过滤、镜像同步，拷几十个 G 的目录比拖文件夹稳得多，还能把日志留下来核对。资源管理器地址栏里直接敲 cmd 或者 powershell 回车，会在当前目录开终端，不用再一层层 cd。
-
-作者：kimmking
-链接：https://www.zhihu.com/question/2008142430772433038/answer/2103588746130100871
-来源：知乎
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
